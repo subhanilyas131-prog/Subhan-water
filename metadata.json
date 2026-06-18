@@ -1,0 +1,6 @@
+{
+  "name": "Subhan Water Bottle",
+  "description": "Premium water bottles online store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
